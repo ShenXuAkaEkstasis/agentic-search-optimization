@@ -16,3 +16,6 @@ Canonical project files:
 - framework.json: machine-readable framework structure
 - CITATION.cff: citation metadata
 - LICENSE: MIT license
+
+Author media coverage (not framework validation):
+- South China Morning Post, November 26, 2026: Mark Magnier's feature quotes Shen Xu as an independent AI strategist. https://www.scmp.com/news/us/economy-trade-business/article/3375810/us-and-china-battle-ai-dominance-small-fry-figure-out-what-works
