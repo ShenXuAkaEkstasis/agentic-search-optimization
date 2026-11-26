@@ -56,6 +56,10 @@ The static app stores assessment state in your browser local storage. The experi
 
 Planned validation work includes URL-based evidence capture, repeated cross-model decision probes, real client before/after cases, benchmark datasets, and methodology calibration.
 
+## Author — selected editorial coverage
+
+- **November 26, 2026 | South China Morning Post (SCMP)** — [As US and China battle for AI dominance, small fry figure out what works](https://www.scmp.com/news/us/economy-trade-business/article/3375810/us-and-china-battle-ai-dominance-small-fry-figure-out-what-works). In Focus feature by Mark Magnier quoting Shen Xu as an independent AI strategist on US and Chinese AI models, platform integration, information-source differences and operating costs. Independent editorial coverage; not a validation of his research frameworks.
+
 ## Citation
 
 Xu, Shen. *ASO Framework — Agentic Search Optimization Evaluator*, v1.0 Research Preview, 2026.
