@@ -60,6 +60,11 @@ Planned validation work includes URL-based evidence capture, repeated cross-mode
 
 - **November 26, 2026 | South China Morning Post (SCMP)** — [As US and China battle for AI dominance, small fry figure out what works](https://www.scmp.com/news/us/economy-trade-business/article/3375810/us-and-china-battle-ai-dominance-small-fry-figure-out-what-works). In Focus feature by Mark Magnier quoting Shen Xu as an independent AI strategist on US and Chinese AI models, platform integration, information-source differences and operating costs. Independent editorial coverage; not a validation of his research frameworks.
 
+
+## Award recognition — press release coverage
+
+- **Business Insider (Markets Insider)** — [Shen Xu Receives a 2026 Global Recognition Award for Advancing AI-Mediated Decision Systems and Economic Coordination Frameworks](https://markets.businessinsider.com/news/stocks/shen-xu-receives-a-2026-global-recognition-award-for-advancing-ai-mediated-decision-systems-and-economic-coordination-frameworks-1036283725). Award announcement distributed as a press release; distinct from independent editorial interviews, and not independent validation of the research frameworks. [Official award recipient profile](https://globalrecognitionawards.org/winners/2026/shen-xu-recognized-with-a-2026-global-recognition-award/).
+
 ## Citation
 
 Xu, Shen. *ASO Framework — Agentic Search Optimization Evaluator*, v1.0 Research Preview, 2026.
