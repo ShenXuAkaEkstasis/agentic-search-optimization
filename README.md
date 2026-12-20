@@ -81,6 +81,7 @@ Authored technical community articles by Shen Xu. Community publication does not
 
 ### Chinese-language community articles · November–December 2026
 
+- 2026-12-20 · Alibaba Cloud · [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219)
 - 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353)
 - 2026-12-16 · Tencent Cloud · [AI Agent时代的商业竞争：从产品功能广度到需求匹配精度](https://cloud.tencent.com/developer/article/2813176)
 - 2026-11-19 · Tencent Cloud · [ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？](https://cloud.tencent.com/developer/article/2788867)
