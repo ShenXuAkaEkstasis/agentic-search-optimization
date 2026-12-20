@@ -79,6 +79,14 @@ Authored technical community articles by Shen Xu. Community publication does not
 - **IBM TechXchange Community (October 13, 2026):** [Decision Authority in AI Agents: Why Context Matters More Than Automation](https://community.ibm.com/community/user/blogs/shen-xu/2026/10/13/decision-authority-in-ai-agents) — distinguishes automation from delegated decision authority, contextual judgment from permission, and agent memory from binding instructions.
 - **DEV Community:** [Portable AI Agent Memory: What Should Move When Users Switch Agents?](https://dev.to/shen_xu/portable-ai-agent-memory-what-should-move-when-users-switch-agents-900) — implementation and design considerations.
 
+### Chinese-language community articles · November–December 2026
+
+- 2026-12-18 (updated 2026-12-19) · Tencent Cloud · [AI 获客能比客户的第一封询价邮件早多久？](https://cloud.tencent.com/developer/article/2815353)
+- 2026-12-16 · Tencent Cloud · [AI Agent时代的商业竞争：从产品功能广度到需求匹配精度](https://cloud.tencent.com/developer/article/2813176)
+- 2026-11-19 · Tencent Cloud · [ChatGPT既能投广告，又允许商家入驻：GEO和数字营销将发生什么变化？](https://cloud.tencent.com/developer/article/2788867)
+
+[Publication index with English summaries](https://github.com/ShenXuAkaEkstasis/a2a-market-architecture/blob/main/publications.md#chinese-language-articles)
+
 ## Related book — bibliographic and retail listings
 
 **Shen Xu.** *From Search to Agentic Commerce: Attribution Collapse, Agentic Search, Decision Authority, and A2A Markets*. Eliva Press, 2026. ISBN 9789999353236.
